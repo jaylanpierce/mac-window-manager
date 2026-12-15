@@ -8,7 +8,7 @@ Simple keyboard window snapping for macOS, built with [Hammerspoon](https://www.
 2. Clone this repo as your Hammerspoon config folder:
 
    ```sh
-   git clone https://github.com/jaypierce/mac-window-manager.git ~/.hammerspoon
+   git clone https://github.com/jaylanpierce/mac-window-manager.git ~/.hammerspoon
    ```
 
    If `~/.hammerspoon` already exists and isn't empty, back it up and move it first.
